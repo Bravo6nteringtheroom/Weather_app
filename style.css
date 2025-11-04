@@ -1,11 +1,21 @@
 body{
-    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 800px
 }
 
-h1{
-    color: brown;
-}
-
-p{
-    color: cadetblue;
+#Input_Login{
+    margin: 2px;
+    padding: 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    gap: 2px;
+    text-align: left;
+    border: 5px solid black;
+    border-radius: 4px;
+    width: 320px;
+    height: 200px;
 }
