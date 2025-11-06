@@ -7,13 +7,24 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <form action="index.php" id="Input_Login">
-        <h1>Login In</h1>
-        <label for="First_name">First_Name</label>
-        <input type="text" id="First_Name">
-        <label for="Last_name">Last_Name</label>
-        <input type="text" id="Last_Value">
-        <button>submit</button>
-    </form>
+    <style>
+        
+    </style>
+    <div id="Main_Container">
+        <h2>Today's Weather</h2>
+        <img src="/Assests/download.jpeg" alt="Weather" id="Weather_icon_img" width="150px" height="150px">
+        <p id="temp_per_C">C&deg;:</p>
+        <p id="Country_name">Country:</p>
+        <p id="Location_Label">Location:</p>
+        <p id="Time_zone">Time:</p>
+    </div>
+
+    <div id="Submit_Container">
+        <input type="text" id="City_name" placeholder="City_name">
+        <button id="sub_btn">Show Weather</button>
+    </div>
+    
+
+    <script src="action.js"></script>
 </body>
 </html>
